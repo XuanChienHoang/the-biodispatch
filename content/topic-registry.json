@@ -1,8 +1,8 @@
 {
   "version": "3.0.0",
-  "fileCount": 270,
-  "lastUpdated": "2026-11-28T16:49:19.164Z",
-  "totalTopics": 246,
+  "fileCount": 272,
+  "lastUpdated": "2026-11-28T22:50:52.429Z",
+  "totalTopics": 248,
   "topics": [
     {
       "id": "lop-nhua-boc-hanh-vi-sinh-ruot",
@@ -59,6 +59,107 @@
         "aging",
         "lao",
         "microscopic"
+      ]
+    },
+    {
+      "id": "taurine-from-natural-foods-or-supplementation",
+      "slugs": [
+        "taurine-from-natural-foods-or-supplementation-en"
+      ],
+      "lang": "en",
+      "titleVi": "Taurine from natural food sources or supplementation: The optimal choice for mitochondrial health",
+      "titleEn": "Taurine from natural food sources or supplementation: The optimal choice for mitochondrial health",
+      "organ": "Cellular Aging",
+      "tier": "Life Dispatch",
+      "doi": "10.3390/nu15194236",
+      "date": "2026-11-28T17:00:00Z",
+      "tags": [
+        "longevity",
+        "energy",
+        "cardiovascular",
+        "mitochondria"
+      ],
+      "leadVi": "",
+      "keywords": [
+        "taurine",
+        "natural",
+        "food",
+        "sources",
+        "supplementation",
+        "optimal",
+        "choice",
+        "mitochondrial",
+        "longevity",
+        "energy",
+        "cardiovascular",
+        "mitochondria",
+        "acts",
+        "vital",
+        "gatekeeper",
+        "aging",
+        "article",
+        "explores",
+        "its",
+        "protection",
+        "comparing",
+        "efficacy",
+        "dietary",
+        "intake",
+        "versus",
+        "metabolic",
+        "performance"
+      ]
+    },
+    {
+      "id": "taurine-trong-thuc-pham-tu-nhien-hay-vien-uong-bosung",
+      "slugs": [
+        "taurine-trong-thuc-pham-tu-nhien-hay-vien-uong-bosung-vi"
+      ],
+      "lang": "vi",
+      "titleVi": "Taurine từ nguồn thực phẩm tự nhiên hay viên uống bổ sung: Sự lựa chọn tối ưu cho ty thể",
+      "titleEn": "Taurine từ nguồn thực phẩm tự nhiên hay viên uống bổ sung: Sự lựa chọn tối ưu cho ty thể",
+      "organ": "Cellular Aging",
+      "tier": "Life Dispatch",
+      "doi": "10.3390/nu15194236",
+      "date": "2026-11-28T17:00:00Z",
+      "tags": [
+        "lao-hoa",
+        "nang-luong",
+        "tim-mach",
+        "ty-the"
+      ],
+      "leadVi": "Trong những buổi tư vấn về sức khỏe chuyển hóa, tôi thường nhận được câu hỏi từ các bạn trẻ trung niên về việc làm sao để duy trì sự tỉnh tá",
+      "keywords": [
+        "taurine",
+        "nguon",
+        "thuc",
+        "pham",
+        "nhien",
+        "vien",
+        "uong",
+        "sung",
+        "lua",
+        "chon",
+        "toi",
+        "lao",
+        "hoa",
+        "nang",
+        "luong",
+        "tim",
+        "mach",
+        "chi",
+        "axit",
+        "amin",
+        "thiet",
+        "yeu",
+        "con",
+        "chia",
+        "khoa",
+        "van",
+        "hanh",
+        "tuoi",
+        "trung",
+        "nien"
       ]
     },
     {

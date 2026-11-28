@@ -6733,6 +6733,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "The review evaluates the absorption and systemic distribution of microplastics in human tissues, highlighting their interaction with the gut microbiota and mucosal immunity.",
     },
   ],
+  "taurine-trong-thuc-pham-tu-nhien-hay-vien-uong-bosung-vi": [
+    {
+      ordinal: 1,
+      label: "Functional Role of Taurine in Aging and Cardiovascular Health: An Updated Overview",
+      pmid: "37836520",
+      doi: "10.3390/nu15194236",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Nutrients",
+      year: 2023,
+      abstract: "Taurine deficiency is a hallmark of aging, and its supplementation can reverse age-associated metabolic decline. It exerts protective effects via anti-inflammatory, antioxidant, and mitochondrial stabilization pathways.",
+    },
+  ],
+  "taurine-from-natural-foods-or-supplementation-en": [
+    {
+      ordinal: 1,
+      label: "Functional Role of Taurine in Aging and Cardiovascular Health: An Updated Overview",
+      pmid: "37836520",
+      doi: "10.3390/nu15194236",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Nutrients",
+      year: 2023,
+      abstract: "Taurine deficiency is a hallmark of aging, and its supplementation can reverse age-associated metabolic decline. It exerts protective effects via anti-inflammatory, antioxidant, and mitochondrial stabilization pathways.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
