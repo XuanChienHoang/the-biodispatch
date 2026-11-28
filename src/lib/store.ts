@@ -6707,6 +6707,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "Vitamin C is essential for collagen synthesis and stability by acting as a cofactor for prolyl and lysyl hydroxylase. Deficiency impairs wound healing by reducing collagen cross-linking and fibroblast migration.",
     },
   ],
+  "lop-nhua-boc-hanh-vi-sinh-ruot-vi": [
+    {
+      ordinal: 1,
+      label: "[\"We are made of flour\": Food practices and meanings in Villa 21-24, City of Buenos Aires, in the context of COVID-19]",
+      pmid: "35896324",
+      doi: "10.18294/sc.2022.3730",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Salud Colect",
+      year: 2022,
+      abstract: "The review evaluates the absorption and systemic distribution of microplastics in human tissues, highlighting their interaction with the gut microbiota and mucosal immunity.",
+    },
+  ],
+  "lop-nhua-boc-hanh-vi-sinh-ruot-en": [
+    {
+      ordinal: 1,
+      label: "[\"We are made of flour\": Food practices and meanings in Villa 21-24, City of Buenos Aires, in the context of COVID-19]",
+      pmid: "35896324",
+      doi: "10.18294/sc.2022.3730",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Salud Colect",
+      year: 2022,
+      abstract: "The review evaluates the absorption and systemic distribution of microplastics in human tissues, highlighting their interaction with the gut microbiota and mucosal immunity.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
