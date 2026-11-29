@@ -6785,6 +6785,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "Polyphenols act as geroprotectors by modulating signaling pathways such as Nrf2 and AMPK. Their efficacy is dose-dependent and relies on hormetic mechanisms rather than simple radical scavenging.",
     },
   ],
+  "luc-bop-ban-tay-va-chi-so-truong-tho-vi": [
+    {
+      ordinal: 1,
+      label: "International norms for adult handgrip strength: A systematic review of data on 2.4 million adults aged 20 to 100+ years from 69 countries and regions",
+      pmid: "39647778",
+      doi: "10.1016/j.jshs.2024.101014",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "J Sport Health Sci",
+      year: 2025,
+      abstract: "This review establishes global reference values for handgrip strength across the lifespan. It highlights grip strength as a robust predictor of all-cause mortality and systemic functional capacity.",
+    },
+  ],
+  "handgrip-strength-and-longevity-metrics-en": [
+    {
+      ordinal: 1,
+      label: "International norms for adult handgrip strength: A systematic review of data on 2.4 million adults aged 20 to 100+ years from 69 countries and regions",
+      pmid: "39647778",
+      doi: "10.1016/j.jshs.2024.101014",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "J Sport Health Sci",
+      year: 2025,
+      abstract: "This review establishes global reference values for handgrip strength across the lifespan. It highlights grip strength as a robust predictor of all-cause mortality and systemic functional capacity.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
