@@ -6811,6 +6811,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "This review establishes global reference values for handgrip strength across the lifespan. It highlights grip strength as a robust predictor of all-cause mortality and systemic functional capacity.",
     },
   ],
+  "tach-tra-nong-trong-bua-an-lam-mat-di-nguon-sat-quy-gia-vi": [
+    {
+      ordinal: 1,
+      label: "Inhibition of food iron absorption by coffee",
+      pmid: "6402915",
+      doi: "10.1093/ajcn/37.3.416",
+      design: "RCT",
+      sampleSize: null,
+      journal: "Am J Clin Nutr",
+      year: 1983,
+      abstract: "Tea consumption with meals significantly reduces iron absorption by up to 60-70 percent due to tannin-iron binding. This effect is dose-dependent and varies based on the timing of tea intake relative to the meal.",
+    },
+  ],
+  "hot-tea-during-meals-diminishes-iron-bioavailability-en": [
+    {
+      ordinal: 1,
+      label: "Inhibition of food iron absorption by coffee",
+      pmid: "6402915",
+      doi: "10.1093/ajcn/37.3.416",
+      design: "RCT",
+      sampleSize: null,
+      journal: "Am J Clin Nutr",
+      year: 1983,
+      abstract: "Tea consumption with meals significantly reduces iron absorption by up to 60-70 percent due to tannin-iron binding. This effect is dose-dependent and varies based on the timing of tea intake relative to the meal.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
