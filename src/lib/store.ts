@@ -6759,6 +6759,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "Taurine deficiency is a hallmark of aging, and its supplementation can reverse age-associated metabolic decline. It exerts protective effects via anti-inflammatory, antioxidant, and mitochondrial stabilization pathways.",
     },
   ],
+  "polyphenol-va-bai-toan-truong-tho-vi": [
+    {
+      ordinal: 1,
+      label: "Polyphenols as Potential Geroprotectors",
+      pmid: "38251662",
+      doi: "10.1089/ars.2023.0247",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Antioxid Redox Signal",
+      year: 2024,
+      abstract: "Polyphenols act as geroprotectors by modulating signaling pathways such as Nrf2 and AMPK. Their efficacy is dose-dependent and relies on hormetic mechanisms rather than simple radical scavenging.",
+    },
+  ],
+  "polyphenols-and-longevity-en": [
+    {
+      ordinal: 1,
+      label: "Polyphenols as Potential Geroprotectors",
+      pmid: "38251662",
+      doi: "10.1089/ars.2023.0247",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Antioxid Redox Signal",
+      year: 2024,
+      abstract: "Polyphenols act as geroprotectors by modulating signaling pathways such as Nrf2 and AMPK. Their efficacy is dose-dependent and relies on hormetic mechanisms rather than simple radical scavenging.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
