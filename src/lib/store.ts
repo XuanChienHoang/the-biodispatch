@@ -6889,6 +6889,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "Eccentric exercise places high mechanical loads on fewer recruited muscle fibers, leading to unique adaptations in tendon stiffness and muscle fascicle length.",
     },
   ],
+  "tinh-the-khoang-trong-he-thong-loc-than-vi": [
+    {
+      ordinal: 1,
+      label: "Kidney Stone Prevention",
+      pmid: "36906146",
+      doi: "10.1016/j.advnut.2023.03.002",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Adv Nutr",
+      year: 2023,
+      abstract: "Dietary interventions including increased fluid intake, reduced sodium, and adequate calcium are essential for stone prevention. Citrate and potassium intake play significant roles in modulating urinary chemistry.",
+    },
+  ],
+  "mineral-crystals-in-the-renal-filtration-system-en": [
+    {
+      ordinal: 1,
+      label: "Kidney Stone Prevention",
+      pmid: "36906146",
+      doi: "10.1016/j.advnut.2023.03.002",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Adv Nutr",
+      year: 2023,
+      abstract: "Dietary interventions including increased fluid intake, reduced sodium, and adequate calcium are essential for stone prevention. Citrate and potassium intake play significant roles in modulating urinary chemistry.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {

@@ -1,8 +1,8 @@
 {
   "version": "3.0.0",
-  "fileCount": 282,
-  "lastUpdated": "2026-11-30T17:14:52.161Z",
-  "totalTopics": 258,
+  "fileCount": 284,
+  "lastUpdated": "2026-11-30T20:33:29.822Z",
+  "totalTopics": 260,
   "topics": [
     {
       "id": "di-xuong-doc-so-voi-di-len-doc-cot-song",
@@ -106,6 +106,110 @@
         "stretch",
         "often",
         "dismissed"
+      ]
+    },
+    {
+      "id": "mineral-crystals-in-the-renal-filtration-system",
+      "slugs": [
+        "mineral-crystals-in-the-renal-filtration-system-en"
+      ],
+      "lang": "en",
+      "titleVi": "Mineral crystals in the renal filtration system: The art of balancing fluid and osmotic pressure",
+      "titleEn": "Mineral crystals in the renal filtration system: The art of balancing fluid and osmotic pressure",
+      "organ": "Metabolic",
+      "tier": "Life Dispatch",
+      "doi": "10.1016/j.advnut.2023.03.002",
+      "date": "2026-11-30T17:00:00Z",
+      "tags": [
+        "kidney",
+        "hydration",
+        "electrolytes",
+        "metabolism"
+      ],
+      "leadVi": "",
+      "keywords": [
+        "mineral",
+        "crystals",
+        "renal",
+        "filtration",
+        "system",
+        "art",
+        "balancing",
+        "fluid",
+        "osmotic",
+        "pressure",
+        "kidney",
+        "hydration",
+        "electrolytes",
+        "metabolism",
+        "approximately",
+        "percent",
+        "adult",
+        "population",
+        "will",
+        "face",
+        "stones",
+        "least",
+        "once",
+        "simple",
+        "understanding",
+        "ionic",
+        "matrix",
+        "within",
+        "tubules",
+        "vital"
+      ]
+    },
+    {
+      "id": "tinh-the-khoang-trong-he-thong-loc-than",
+      "slugs": [
+        "tinh-the-khoang-trong-he-thong-loc-than-vi"
+      ],
+      "lang": "vi",
+      "titleVi": "Những tinh thể khoáng trong hệ thống lọc thận: Nghệ thuật cân bằng dịch và áp suất thẩm thấu",
+      "titleEn": "Những tinh thể khoáng trong hệ thống lọc thận: Nghệ thuật cân bằng dịch và áp suất thẩm thấu",
+      "organ": "Metabolic",
+      "tier": "Life Dispatch",
+      "doi": "10.1016/j.advnut.2023.03.002",
+      "date": "2026-11-30T17:00:00Z",
+      "tags": [
+        "than",
+        "nuoc",
+        "dien-giai",
+        "chuyen-hoa"
+      ],
+      "leadVi": "Khoảng 10 đến 15 phần trăm dân số trưởng thành sẽ trải qua ít nhất một đợt sỏi tiết niệu trong đời, với tỷ lệ tái phát lên tới 50 phần trăm ",
+      "keywords": [
+        "tinh",
+        "khoang",
+        "thong",
+        "loc",
+        "than",
+        "nghe",
+        "thuat",
+        "can",
+        "bang",
+        "dich",
+        "suat",
+        "tham",
+        "thau",
+        "nuoc",
+        "dien",
+        "hoa",
+        "tram",
+        "dan",
+        "truong",
+        "thanh",
+        "doi",
+        "soi",
+        "nhat",
+        "lan",
+        "thay",
+        "chi",
+        "tap",
+        "trung",
+        "vao",
+        "viec"
       ]
     },
     {
