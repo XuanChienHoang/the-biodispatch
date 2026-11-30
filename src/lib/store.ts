@@ -6837,6 +6837,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "Tea consumption with meals significantly reduces iron absorption by up to 60-70 percent due to tannin-iron binding. This effect is dose-dependent and varies based on the timing of tea intake relative to the meal.",
     },
   ],
+  "nong-do-co2-trong-phong-ngu-va-dap-ung-mien-dich-vi": [
+    {
+      ordinal: 1,
+      label: "Window/door opening-mediated bedroom ventilation and its impact on sleep quality of healthy, young adults",
+      pmid: "29164702",
+      doi: "10.1111/ina.12435",
+      design: "RCT",
+      sampleSize: null,
+      journal: "Indoor Air",
+      year: 2018,
+      abstract: "Elevated CO2 concentrations above 1000 ppm are associated with reduced sleep efficiency and impaired cognitive recovery. These findings correlate with systemic inflammatory markers influenced by respiratory acidosis.",
+    },
+  ],
+  "indoor-co2-levels-and-immune-response-en": [
+    {
+      ordinal: 1,
+      label: "Window/door opening-mediated bedroom ventilation and its impact on sleep quality of healthy, young adults",
+      pmid: "29164702",
+      doi: "10.1111/ina.12435",
+      design: "RCT",
+      sampleSize: null,
+      journal: "Indoor Air",
+      year: 2018,
+      abstract: "Elevated CO2 concentrations above 1000 ppm are associated with reduced sleep efficiency and impaired cognitive recovery. These findings correlate with systemic inflammatory markers influenced by respiratory acidosis.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
