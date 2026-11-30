@@ -6863,6 +6863,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "Elevated CO2 concentrations above 1000 ppm are associated with reduced sleep efficiency and impaired cognitive recovery. These findings correlate with systemic inflammatory markers influenced by respiratory acidosis.",
     },
   ],
+  "di-xuong-doc-so-voi-di-len-doc-cot-song-vi": [
+    {
+      ordinal: 1,
+      label: "Eccentric Muscle Contractions: Risks and Benefits",
+      pmid: "31130877",
+      doi: "10.3389/fphys.2019.00536",
+      design: "Review",
+      sampleSize: null,
+      journal: "Front Physiol",
+      year: 2019,
+      abstract: "Eccentric exercise places high mechanical loads on fewer recruited muscle fibers, leading to unique adaptations in tendon stiffness and muscle fascicle length.",
+    },
+  ],
+  "eccentric-downhill-vs-concentric-uphill-walking-en": [
+    {
+      ordinal: 1,
+      label: "Eccentric Muscle Contractions: Risks and Benefits",
+      pmid: "31130877",
+      doi: "10.3389/fphys.2019.00536",
+      design: "Review",
+      sampleSize: null,
+      journal: "Front Physiol",
+      year: 2019,
+      abstract: "Eccentric exercise places high mechanical loads on fewer recruited muscle fibers, leading to unique adaptations in tendon stiffness and muscle fascicle length.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
