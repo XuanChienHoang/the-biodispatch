@@ -6915,6 +6915,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "Dietary interventions including increased fluid intake, reduced sodium, and adequate calcium are essential for stone prevention. Citrate and potassium intake play significant roles in modulating urinary chemistry.",
     },
   ],
+  "tieng-on-hong-va-mach-nao-phuc-hoi-tri-nho-dai-han-vi": [
+    {
+      ordinal: 1,
+      label: "One night of closed-loop auditory stimulation during sleep enhances memory consolidation in patients with Alzheimer's Disease",
+      pmid: "42780054",
+      doi: "10.64898/2026.09.14.26360893",
+      design: "RCT",
+      sampleSize: null,
+      journal: "medRxiv",
+      year: 2026,
+      abstract: "Targeted acoustic stimulation locked to slow oscillation phases reliably enhances slow-wave activity and improves declarative memory retention in humans.",
+    },
+  ],
+  "pink-noise-and-long-term-memory-restoration-en": [
+    {
+      ordinal: 1,
+      label: "One night of closed-loop auditory stimulation during sleep enhances memory consolidation in patients with Alzheimer's Disease",
+      pmid: "42780054",
+      doi: "10.64898/2026.09.14.26360893",
+      design: "RCT",
+      sampleSize: null,
+      journal: "medRxiv",
+      year: 2026,
+      abstract: "Targeted acoustic stimulation locked to slow oscillation phases reliably enhances slow-wave activity and improves declarative memory retention in humans.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
