@@ -6941,6 +6941,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "Targeted acoustic stimulation locked to slow oscillation phases reliably enhances slow-wave activity and improves declarative memory retention in humans.",
     },
   ],
+  "bua-sang-giau-dam-dieu-phoi-ghrelin-vi": [
+    {
+      ordinal: 1,
+      label: "The effect of a high-protein breakfast on the drive to eat: a systematic review and meta-analysis",
+      pmid: "",
+      doi: "10.1093/nutrit/nuaa019",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Nutrition Reviews",
+      year: 2020,
+      abstract: "High-protein breakfast consumption significantly reduces postprandial ghrelin concentrations and increases satiety compared to low-protein alternatives. This effect contributes to a reduced drive to eat during the subsequent hours of the day.",
+    },
+  ],
+  "high-protein-breakfast-ghrelin-modulation-en": [
+    {
+      ordinal: 1,
+      label: "The effect of a high-protein breakfast on the drive to eat: a systematic review and meta-analysis",
+      pmid: "",
+      doi: "10.1093/nutrit/nuaa019",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Nutrition Reviews",
+      year: 2020,
+      abstract: "High-protein breakfast consumption significantly reduces postprandial ghrelin concentrations and increases satiety compared to low-protein alternatives. This effect contributes to a reduced drive to eat during the subsequent hours of the day.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
