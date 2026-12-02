@@ -6967,6 +6967,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "High-protein breakfast consumption significantly reduces postprandial ghrelin concentrations and increases satiety compared to low-protein alternatives. This effect contributes to a reduced drive to eat during the subsequent hours of the day.",
     },
   ],
+  "phuc-hoi-hang-rao-lipid-va-duong-huyet-mun-trung-ca-vi": [
+    {
+      ordinal: 1,
+      label: "The Role and Benefits of Dermocosmetics in Acne Management in Japan",
+      pmid: "37338719",
+      doi: "10.1007/s13555-023-00943-x",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Dermatol Ther (Heidelb)",
+      year: 2023,
+      abstract: "This review evaluates the integrated role of dermocosmetics as adjuvants in Japanese acne therapy, demonstrating their capacity to restore epidermal barrier function, reduce TEWL, and enhance clinical outcomes alongside pharmacological treatments.",
+    },
+  ],
+  "lipid-barrier-repair-and-glycemic-load-acne-en": [
+    {
+      ordinal: 1,
+      label: "The Role and Benefits of Dermocosmetics in Acne Management in Japan",
+      pmid: "37338719",
+      doi: "10.1007/s13555-023-00943-x",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Dermatol Ther (Heidelb)",
+      year: 2023,
+      abstract: "This review evaluates the integrated role of dermocosmetics as adjuvants in Japanese acne therapy, demonstrating their capacity to restore epidermal barrier function, reduce TEWL, and enhance clinical outcomes alongside pharmacological treatments.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
