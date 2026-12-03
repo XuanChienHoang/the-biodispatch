@@ -7019,6 +7019,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "Core body temperature reduction is a fundamental trigger for sleep onset and maintenance. Disruptions in this thermal regulation are linked to chronic insomnia and cognitive decline.",
     },
   ],
+  "que-ong-tieu-va-que-vo-day-vi": [
+    {
+      ordinal: 1,
+      label: "Cinnamon extract improves insulin sensitivity in the brain and lowers liver fat in mouse models of obesity",
+      pmid: "24643026",
+      doi: "10.1371/journal.pone.0092358",
+      design: "RCT",
+      sampleSize: null,
+      journal: "PLoS One",
+      year: 2014,
+      abstract: "Cinnamon extract enhances insulin signaling pathways and reduces hepatic lipid accumulation. Its bioactive components act as potent modulators of metabolic homeostasis.",
+    },
+  ],
+  "cinnamomum-verum-vs-cassia-en": [
+    {
+      ordinal: 1,
+      label: "Cinnamon extract improves insulin sensitivity in the brain and lowers liver fat in mouse models of obesity",
+      pmid: "24643026",
+      doi: "10.1371/journal.pone.0092358",
+      design: "RCT",
+      sampleSize: null,
+      journal: "PLoS One",
+      year: 2014,
+      abstract: "Cinnamon extract enhances insulin signaling pathways and reduces hepatic lipid accumulation. Its bioactive components act as potent modulators of metabolic homeostasis.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
