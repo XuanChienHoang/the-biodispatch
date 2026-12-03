@@ -6993,6 +6993,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "This review evaluates the integrated role of dermocosmetics as adjuvants in Japanese acne therapy, demonstrating their capacity to restore epidermal barrier function, reduce TEWL, and enhance clinical outcomes alongside pharmacological treatments.",
     },
   ],
+  "thay-doi-nhiet-do-co-the-va-giac-ngu-vi": [
+    {
+      ordinal: 1,
+      label: "Physiological Effects of Far-Infrared-Emitting Garments on Sleep, Thermoregulation, and Autonomic Function Assessed Using Wearable Sensors",
+      pmid: "41600346",
+      doi: "10.3390/s26020550",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Sensors (Basel)",
+      year: 2026,
+      abstract: "Core body temperature reduction is a fundamental trigger for sleep onset and maintenance. Disruptions in this thermal regulation are linked to chronic insomnia and cognitive decline.",
+    },
+  ],
+  "core-body-temperature-and-sleep-en": [
+    {
+      ordinal: 1,
+      label: "Physiological Effects of Far-Infrared-Emitting Garments on Sleep, Thermoregulation, and Autonomic Function Assessed Using Wearable Sensors",
+      pmid: "41600346",
+      doi: "10.3390/s26020550",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Sensors (Basel)",
+      year: 2026,
+      abstract: "Core body temperature reduction is a fundamental trigger for sleep onset and maintenance. Disruptions in this thermal regulation are linked to chronic insomnia and cognitive decline.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
