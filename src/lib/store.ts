@@ -7097,6 +7097,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "Paranasal sinuses continuously generate high concentrations of nitric oxide via inducible nitric oxide synthase. Nasal breathing transports this endogenous gas to the lower respiratory tract, acting as a selective pulmonary vasodilator that enhances oxygen uptake and optimizes autonomic equilibrium.",
     },
   ],
+  "rau-cu-tuoi-hay-rau-cu-nau-chin-trong-bao-ve-da-vi": [
+    {
+      ordinal: 1,
+      label: "Vegetable as a Source of Bioactive Compounds with Photoprotective Properties: Implication in the Aging Process",
+      pmid: "37630784",
+      doi: "10.3390/nu15163594",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Nutrients",
+      year: 2023,
+      abstract: "This study evaluates how vegetable-derived bioactive compounds modulate oxidative stress and inflammation in skin cells. It emphasizes that processing methods significantly enhance the bioavailability of specific carotenoids and polyphenols essential for photoprotection.",
+    },
+  ],
+  "raw-versus-cooked-vegetables-for-skin-photoprotection-en": [
+    {
+      ordinal: 1,
+      label: "Vegetable as a Source of Bioactive Compounds with Photoprotective Properties: Implication in the Aging Process",
+      pmid: "37630784",
+      doi: "10.3390/nu15163594",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Nutrients",
+      year: 2023,
+      abstract: "This study evaluates how vegetable-derived bioactive compounds modulate oxidative stress and inflammation in skin cells. It emphasizes that processing methods significantly enhance the bioavailability of specific carotenoids and polyphenols essential for photoprotection.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
