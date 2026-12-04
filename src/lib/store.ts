@@ -7071,6 +7071,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "The review highlights the neuroprotective roles of omega-3 polyunsaturated fatty acids and polyphenols like curcumin in modulating neuroinflammation and oxidative stress. These nutrients facilitate neuronal membrane stabilization and promote brain-derived neurotrophic factor (BDNF) expression.",
     },
   ],
+  "luong-khi-tho-xoang-mui-nitric-oxide-huyet-ap-vi": [
+    {
+      ordinal: 1,
+      label: "Nasal nitric oxide in man",
+      pmid: "10491460",
+      doi: "10.1136/thx.54.10.947",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Thorax",
+      year: 1999,
+      abstract: "Paranasal sinuses continuously generate high concentrations of nitric oxide via inducible nitric oxide synthase. Nasal breathing transports this endogenous gas to the lower respiratory tract, acting as a selective pulmonary vasodilator that enhances oxygen uptake and optimizes autonomic equilibrium.",
+    },
+  ],
+  "nasal-airflow-nitric-oxide-sleep-blood-pressure-en": [
+    {
+      ordinal: 1,
+      label: "Nasal nitric oxide in man",
+      pmid: "10491460",
+      doi: "10.1136/thx.54.10.947",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Thorax",
+      year: 1999,
+      abstract: "Paranasal sinuses continuously generate high concentrations of nitric oxide via inducible nitric oxide synthase. Nasal breathing transports this endogenous gas to the lower respiratory tract, acting as a selective pulmonary vasodilator that enhances oxygen uptake and optimizes autonomic equilibrium.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
