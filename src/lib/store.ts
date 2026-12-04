@@ -7045,6 +7045,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "Cinnamon extract enhances insulin signaling pathways and reduces hepatic lipid accumulation. Its bioactive components act as potent modulators of metabolic homeostasis.",
     },
   ],
+  "omega-3-va-curcumin-trong-bao-ve-nao-bo-vi": [
+    {
+      ordinal: 1,
+      label: "Mitigating Traumatic Brain Injury: A Narrative Review of Supplementation and Dietary Protocols",
+      pmid: "39125311",
+      doi: "10.3390/nu16152430",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Nutrients",
+      year: 2024,
+      abstract: "The review highlights the neuroprotective roles of omega-3 polyunsaturated fatty acids and polyphenols like curcumin in modulating neuroinflammation and oxidative stress. These nutrients facilitate neuronal membrane stabilization and promote brain-derived neurotrophic factor (BDNF) expression.",
+    },
+  ],
+  "omega-3-and-curcumin-for-brain-resilience-en": [
+    {
+      ordinal: 1,
+      label: "Mitigating Traumatic Brain Injury: A Narrative Review of Supplementation and Dietary Protocols",
+      pmid: "39125311",
+      doi: "10.3390/nu16152430",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Nutrients",
+      year: 2024,
+      abstract: "The review highlights the neuroprotective roles of omega-3 polyunsaturated fatty acids and polyphenols like curcumin in modulating neuroinflammation and oxidative stress. These nutrients facilitate neuronal membrane stabilization and promote brain-derived neurotrophic factor (BDNF) expression.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
