@@ -7123,6 +7123,32 @@ const SEED_REFS: Record<string, Ref[]> = {
       abstract: "This study evaluates how vegetable-derived bioactive compounds modulate oxidative stress and inflammation in skin cells. It emphasizes that processing methods significantly enhance the bioavailability of specific carotenoids and polyphenols essential for photoprotection.",
     },
   ],
+  "tra-xanh-pha-am-hay-tra-xanh-dun-ky-vi": [
+    {
+      ordinal: 1,
+      label: "Polyphenols and Their Impact on the Prevention of Neurodegenerative Diseases and Development",
+      pmid: "37571391",
+      doi: "10.3390/nu15153454",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Nutrients",
+      year: 2023,
+      abstract: "The review highlights how polyphenol bioavailability and structural stability are profoundly influenced by thermal processing, influencing cellular stress pathways and tissue protection.",
+    },
+  ],
+  "green-tea-steeped-vs-green-tea-boiled-en": [
+    {
+      ordinal: 1,
+      label: "Polyphenols and Their Impact on the Prevention of Neurodegenerative Diseases and Development",
+      pmid: "37571391",
+      doi: "10.3390/nu15153454",
+      design: "Systematic Review",
+      sampleSize: null,
+      journal: "Nutrients",
+      year: 2023,
+      abstract: "The review highlights how polyphenol bioavailability and structural stability are profoundly influenced by thermal processing, influencing cellular stress pathways and tissue protection.",
+    },
+  ],
 };
 
 export interface MarkdownArticleData extends Article {
